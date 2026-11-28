@@ -40,7 +40,7 @@ Earlier in my career, I led a team at [Chegg](https://www.chegg.com) fine-tuning
 I hold an M.Sc. in Applied Mathematics from [Tel Aviv University](https://english.tau.ac.il/) and a B.Sc. in Computer Science and Mathematics from [Bar-Ilan University](https://www.biu.ac.il/en).
 
 ### Links  
-[Google Scholar](https://scholar.google.com/citations?user=6yT0YfgAAAAJ&hl=en) | [LinkedIn](https://www.linkedin.com/in/victor-m-88340822) | [Resume](media/resume.pdf) | [X (Twitter)](https://x.com/MrColeslaw972) | [GitHub](https://github.com/mrcabbage972) | [Hugging Face](https://huggingface.co/cabbage972) | [ORCID](https://orcid.org/0009-0008-9088-9515)
+[Google Scholar](https://scholar.google.com/citations?user=6yT0YfgAAAAJ&hl=en) | [Semantic Scholar](https://www.semanticscholar.org/author/Victor-May/2294360874) | [LinkedIn](https://www.linkedin.com/in/victor-m-88340822) | [Resume](media/resume.pdf) | [X (Twitter)](https://x.com/MrColeslaw972) | [GitHub](https://github.com/mrcabbage972) | [Hugging Face](https://huggingface.co/cabbage972) | [ORCID](https://orcid.org/0009-0008-9088-9515)
 
 ## News
 **November 2026**: Released [corpus-assay 0.2.0](https://github.com/mrcabbage972/corpus-assay/releases/tag/v0.2.0), a tool for benchmark decontamination of LLM pretraining data, now with a `filter` command that writes cleaned shards and a pinned registry of evaluation benchmarks (MMLU, GSM8K, HellaSwag, HumanEval, AIME and more), also on [Hugging Face](https://huggingface.co/datasets/cabbage972/corpus-assay-benchmark-registry).
