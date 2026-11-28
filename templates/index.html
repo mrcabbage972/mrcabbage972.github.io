@@ -1,59 +1,66 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>{{ section.title }}</title>
-  <link rel="stylesheet" href="/styles.css" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta property="og:title" content="Victor May — ML Engineer & Research Scientist">
-  <meta property="og:description" content="LLMs, NLP, interpretability.">
-  <meta property="og:url" content="https://mrcabbage972.github.io/">
-  <meta name="twitter:card" content="summary_large_image">
+  <title>{{ section.title }}</title>
+  <meta name="description" content="{{ section.description }}">
   <link rel="canonical" href="https://mrcabbage972.github.io/">
+  <link rel="stylesheet" href="/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Inter&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Inter&display=swap" rel="stylesheet">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ section.title }}">
+  <meta property="og:description" content="{{ section.description }}">
+  <meta property="og:url" content="https://mrcabbage972.github.io/">
+  <meta property="og:image" content="https://mrcabbage972.github.io/media/avatar.jpg">
+  <meta property="og:image:alt" content="Portrait of Victor May">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@MrColeslaw972">
 
+  <link rel="me" href="https://github.com/mrcabbage972">
+  <link rel="me" href="https://x.com/MrColeslaw972">
+  <link rel="me" href="https://orcid.org/0009-0008-9088-9515">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Victor May",
+    "url": "https://mrcabbage972.github.io/",
+    "image": "https://mrcabbage972.github.io/media/avatar.jpg",
+    "jobTitle": "Machine Learning Engineer",
+    "worksFor": {"@type": "Organization", "name": "Bridgewater AIA Labs", "url": "https://www.bridgewater.com/"},
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"},
+      {"@type": "CollegeOrUniversity", "name": "Bar-Ilan University"}
+    ],
+    "knowsAbout": ["Large language models", "Code agents", "Evaluation of AI agents", "LLM pretraining data", "Benchmark decontamination", "Forecasting with LLMs"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=6yT0YfgAAAAJ",
+      "https://www.linkedin.com/in/victor-m-88340822",
+      "https://x.com/MrColeslaw972",
+      "https://github.com/mrcabbage972",
+      "https://huggingface.co/cabbage972",
+      "https://orcid.org/0009-0008-9088-9515"
+    ]
+  }
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LR0EJ3GEF4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LR0EJ3GEF4');
+  </script>
 </head>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Victor May",
-  "url": "https://mrcabbage972.github.io/",
-  "image": "https://mrcabbage972.github.io/media/avatar.jpg",
-  "jobTitle": "Staff Software Engineer",
-  "worksFor": {"@type": "Organization", "name": "Google Cloud"},
-  "knowsAbout": ["AI for software engineering", "multilingual NLP", "recommender systems"],
-  "sameAs": [
-    "https://scholar.google.com/…",
-    "https://www.linkedin.com/in/…",
-    "https://x.com/mrcabbage972",
-    "https://github.com/mrcabbage972"
-  ]
-}
-</script>
-
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LR0EJ3GEF4"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-LR0EJ3GEF4');
-</script>
-
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>{{ section.title }}</title>
-  </head>
-  <body>
-    <main>
-      <div class="content-box">
-      {{ section.content | safe }}
-      </div>
-    </main>
-  </body>
+<body>
+  <main>
+    <div class="content-box">
+    {{ section.content | safe }}
+    </div>
+  </main>
+</body>
 </html>

@@ -1,5 +1,6 @@
 +++
 title = "Victor May — Machine Learning Engineer & Researcher"
+description = "Victor May, machine learning engineer at Bridgewater AIA Labs. Code agents and their evaluation, open language models and pretraining data, and LLMs for forecasting."
 template = "index.html"
 +++
 
@@ -9,7 +10,7 @@ template = "index.html"
 ## About Me
 
 <p align="center">
-  <img src="media/avatar.jpg" width="160" style="border-radius: 50%; border: 3px solid #ccc;">
+  <img src="media/avatar.jpg" alt="Victor May" width="160" height="240" style="border-radius: 50%; border: 3px solid #ccc;">
 </p>
 
 Hello, Internet.
@@ -26,7 +27,7 @@ Working on Gemini CLI meant seeing how each new model version interacted with th
 
 ### Open models and training data
 
-Alongside my industry work, I joined the open-source AI community after the initial release of ChatGPT, motivated by making capable models more accessible and their training data easier to inspect and reuse. I helped build [Aurora-M](https://arxiv.org/abs/2404.00399), an open multilingual language and code model, and [MixtureVitae](https://arxiv.org/abs/2509.25531), an open pretraining corpus that prioritizes permissively licensed and public-domain sources.
+Alongside my industry work, I joined the open-source AI community after the initial release of ChatGPT, motivated by making capable models more accessible and their training data easier to inspect and reuse. I helped build [Aurora-M](https://arxiv.org/abs/2404.00399), an open multilingual language and code model, and [MixtureVitae](https://mixturevitae.github.io/), an open pretraining corpus that prioritizes permissively licensed and public-domain sources.
 
 With MixtureVitae, we showed that carefully composed, permissive-first data can support models competitive with broader web-data baselines. The work appeared in [TMLR](https://jmlr.org/tmlr/) with Featured Certification and was presented at ICML 2026. Our follow-up, accepted to the NeurIPS 2026 main track, examines how the composition of pretraining data shapes what models gain from reasoning post-training.
 
@@ -39,7 +40,7 @@ Earlier in my career, I led a team at [Chegg](https://www.chegg.com) fine-tuning
 I hold an M.Sc. in Applied Mathematics from [Tel Aviv University](https://english.tau.ac.il/) and a B.Sc. in Computer Science and Mathematics from [Bar-Ilan University](https://www.biu.ac.il/en).
 
 ### Links  
-[Google Scholar](https://scholar.google.com/citations?user=6yT0YfgAAAAJ&hl=en) | [LinkedIn](https://www.linkedin.com/in/victor-m-88340822) | [Resume](media/resume.pdf) | [X (Twitter)](https://x.com/MrColeslaw972)
+[Google Scholar](https://scholar.google.com/citations?user=6yT0YfgAAAAJ&hl=en) | [LinkedIn](https://www.linkedin.com/in/victor-m-88340822) | [Resume](media/resume.pdf) | [X (Twitter)](https://x.com/MrColeslaw972) | [GitHub](https://github.com/mrcabbage972) | [Hugging Face](https://huggingface.co/cabbage972) | [ORCID](https://orcid.org/0009-0008-9088-9515)
 
 ## News
 **November 2026**: Released [corpus-assay 0.2.0](https://github.com/mrcabbage972/corpus-assay/releases/tag/v0.2.0), a tool for benchmark decontamination of LLM pretraining data, now with a `filter` command that writes cleaned shards and a pinned registry of evaluation benchmarks (MMLU, GSM8K, HellaSwag, HumanEval, AIME and more), also on [Hugging Face](https://huggingface.co/datasets/cabbage972/corpus-assay-benchmark-registry).
