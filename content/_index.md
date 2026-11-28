@@ -26,7 +26,7 @@ Working on Gemini CLI meant seeing how each new model version interacted with th
 
 ### Open models and training data
 
-Alongside my industry work, I joined the open-source AI community after the initial release of ChatGPT, motivated by making capable models more accessible and their training data easier to inspect and reuse. I helped build [Aurora-M](https://arxiv.org/abs/2404.00399), an open multilingual language and code model, and [MixtureVitae](https://arxiv.org/abs/2509.25531), an open pretraining corpus that prioritizes permissively licensed and public-domain sources.
+Alongside my industry work, I joined the open-source AI community after the initial release of ChatGPT, motivated by making capable models more accessible and their training data easier to inspect and reuse. I helped build [Aurora-M](https://arxiv.org/abs/2404.00399), an open multilingual language and code model, and [MixtureVitae](https://mixturevitae.github.io/), an open pretraining corpus that prioritizes permissively licensed and public-domain sources.
 
 With MixtureVitae, we showed that carefully composed, permissive-first data can support models competitive with broader web-data baselines. The work appeared in [TMLR](https://jmlr.org/tmlr/) with Featured Certification and was presented at ICML 2026. Our follow-up, accepted to the NeurIPS 2026 main track, examines how the composition of pretraining data shapes what models gain from reasoning post-training.
 
