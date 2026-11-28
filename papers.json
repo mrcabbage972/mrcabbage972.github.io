@@ -27,6 +27,7 @@
       "url": "https://openreview.net/forum?id=xuYhTNhE8w",
       "arxiv": "https://arxiv.org/abs/2509.25531",
       "github": "https://github.com/ontocord/mixturevitae",
+      "project": "https://mixturevitae.github.io/",
       "scholar": "https://scholar.google.com/scholar?q=MixtureVitae%3A+Open+Web-Scale+Pretraining+Dataset",
       "status": "accepted",
       "venue": "Transactions on Machine Learning Research (TMLR)"
@@ -55,7 +56,8 @@
         "cs.AI"
       ],
       "venue": "International Conference on Software Engineering (ICSE), Research Track",
-      "venue_url": "",
+      "venue_url": "https://conf.researchr.org/home/icse-2026",
+      "conference_page": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/172/FreshBrew-A-Benchmark-for-Evaluating-AI-Agents-on-Java-Code-Migration",
 
       "openreview": "",
        "status": "accepted"
@@ -92,6 +94,7 @@
   "url": "https://arxiv.org/abs/2507.12367",
   "arxiv": "https://arxiv.org/abs/2507.12367",
   "github": "https://github.com/mrcabbage972/GitChameleonBenchmark",
+  "project": "https://gitchameleon-2-0.github.io/",
   "google_research": "https://research.google/pubs/gitchameleon-20-evaluating-ai-code-generation-against-python-library-version-incompatibilities/",
   "twitter": "https://x.com/nizar_islah/status/1857423702175223994",
   "scholar": "https://scholar.google.com/scholar?q=GitChameleon%3A+Evaluating+AI+Code+Generation+Against+Python+Library+Version+Incompatibilities",

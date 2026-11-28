@@ -136,6 +136,11 @@
             <img src="https://img.shields.io/badge/Twitter%20thread-1DA1F2.svg?style=flat-square&logo=twitter&logoColor=white" alt="Twitter thread">
           </a>
         {% endif %}
+        {% if pub.conference_page %}
+          <a class="pub-badge" href="{{ pub.conference_page }}" target="_blank" rel="noopener">
+            <img src="https://img.shields.io/badge/Conference%20page-%2300798c.svg?style=flat-square&logo=googlechrome&logoColor=white" alt="Conference page">
+          </a>
+        {% endif %}
         {% if pub.project %}
           <a class="pub-badge" href="{{ pub.project }}" target="_blank" rel="noopener">
             <img src="https://img.shields.io/badge/Project-%233e3e3e.svg?style=flat-square&logo=googlechrome&logoColor=white" alt="Project page">
