@@ -29,7 +29,7 @@ Working on Gemini CLI meant seeing how each new model version interacted with th
 
 Alongside my industry work, I joined the open-source AI community after the initial release of ChatGPT, motivated by making capable models more accessible and their training data easier to inspect and reuse. I helped build [Aurora-M](https://arxiv.org/abs/2404.00399), an open multilingual language and code model, and [MixtureVitae](https://mixturevitae.github.io/), an open pretraining corpus that prioritizes permissively licensed and public-domain sources.
 
-With MixtureVitae, we showed that carefully composed, permissive-first data can support models competitive with broader web-data baselines. The work appeared in [TMLR](https://jmlr.org/tmlr/) with Featured Certification and was presented at ICML 2026. Our follow-up, accepted to the NeurIPS 2026 main track, examines how the composition of pretraining data shapes what models gain from reasoning post-training.
+With MixtureVitae, we showed that carefully composed, permissive-first data can support models competitive with broader web-data baselines. The work appeared in [TMLR](https://jmlr.org/tmlr/) with Featured Certification and was presented at ICML 2026. Our [follow-up](https://openreview.net/forum?id=MUnBsYNzes), accepted to the NeurIPS 2026 main track, examines how the composition of pretraining data shapes what models gain from reasoning post-training.
 
 Building MixtureVitae also brought me up against benchmark contamination in training data. That led me to build and release [corpus-assay](https://github.com/mrcabbage972/corpus-assay), a standalone open-source library and command-line tool for auditing benchmark overlap in LLM training corpora. It identifies which training documents overlap which benchmark items and records the inputs and settings needed to reproduce each scan.
 
@@ -49,7 +49,7 @@ I hold an M.Sc. in Applied Mathematics from [Tel Aviv University](https://englis
 
 **October 2026**: Our paper ```Evaluating Agents Across Runtime Contracts``` has been accepted to IAEval, the *NeurIPS 2026 Workshop on Evaluation of Interactive Agents*.
 
-**September 2026**: Our paper ```Strong Post-Training from Permissive, Reasoning-Dominant, Web-Scale Pretraining``` has been accepted to *NeurIPS 2026* (Main Track).
+**September 2026**: Our paper [Strong Post-Training from Permissive, Reasoning-Dominant, Web-Scale Pretraining](https://openreview.net/forum?id=MUnBsYNzes) has been accepted to [*NeurIPS 2026*](https://neurips.cc/virtual/2026/loc/sydney/poster/153271) (Main Track).
 
 **May 2026**: Our paper ```MixtureVitae: Open Web-Scale Pretraining Dataset With High Quality Instruction and Reasoning Data Built from Permissive-First Text Sources``` received a J2C Certification at *TMLR* and was presented at *ICML 2026* through the Journal-to-Conference track.
 

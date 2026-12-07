@@ -112,6 +112,27 @@
 
 
 
+    "raj2026_strong_post_training": {
+      "bibtex-type": "inproceedings",
+      "title": "Strong Post-Training from Permissive, Reasoning-Dominant, Web-Scale Pretraining",
+      "author": [
+        "Harsh Raj",
+        "Ali Elganzory",
+        "Marianna Nezhurina",
+        "Victor May",
+        "Van Khue Nguyen",
+        "David Salinas",
+        "Huu Nguyen",
+        "Jenia Jitsev"
+      ],
+      "booktitle": "40th Conference on Neural Information Processing Systems (NeurIPS)",
+      "year": 2026,
+      "url": "https://openreview.net/forum?id=MUnBsYNzes",
+      "conference_page": "https://neurips.cc/virtual/2026/loc/sydney/poster/153271",
+      "venue": "NeurIPS 2026 Main Track",
+      "status": "accepted"
+    },
+
     "may2026_interpreter_persistence": {
       "bibtex-type": "article",
       "title": "Evaluating Agents Across Runtime Contracts: When Mismatch Costs Efficiency or Quality",
